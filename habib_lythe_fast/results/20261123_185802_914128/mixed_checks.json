@@ -1,0 +1,81 @@
+[
+  {
+    "time": 20000.0,
+    "window": 10000.0,
+    "passed": false,
+    "consecutive_passes": 0,
+    "reasons": [
+      "spatial_change",
+      "temporal_change",
+      "density_change",
+      "temporal_tail"
+    ],
+    "metrics": {
+      "spatial_change": 0.12909658582205052,
+      "temporal_change": 0.1262004950478548,
+      "density_change": 0.22722958279051644,
+      "field_power_change": 0.006466930671745484,
+      "field_mean_change": 0.030486637276733015,
+      "temperature_error": 0.0015125688509428636,
+      "field_mean_size": 0.041305737925303176,
+      "spatial_tail": 0.0576853730336834,
+      "temporal_tail": 0.43191774288329415
+    }
+  },
+  {
+    "time": 60000.0,
+    "window": 20000.0,
+    "passed": false,
+    "consecutive_passes": 0,
+    "reasons": [
+      "temporal_tail"
+    ],
+    "metrics": {
+      "spatial_change": 0.04329542053087554,
+      "temporal_change": 0.02976461775976824,
+      "density_change": 0.05552088588004101,
+      "field_power_change": 0.0012934980631357095,
+      "field_mean_change": 0.002506828706862852,
+      "temperature_error": 0.0014538449425607336,
+      "field_mean_size": 0.019762690851377607,
+      "spatial_tail": 0.014596994017282778,
+      "temporal_tail": 0.2960233219045305
+    }
+  },
+  {
+    "time": 140000.0,
+    "window": 40000.0,
+    "passed": true,
+    "consecutive_passes": 1,
+    "reasons": [],
+    "metrics": {
+      "spatial_change": 0.027983738568825755,
+      "temporal_change": 0.04418444225649988,
+      "density_change": 0.0033407779376849484,
+      "field_power_change": 0.00014090190694203186,
+      "field_mean_change": 0.012662933272067755,
+      "temperature_error": 0.001407423917643258,
+      "field_mean_size": 0.034747403867745316,
+      "spatial_tail": 0.012060060282019842,
+      "temporal_tail": 0.1478462130418745
+    }
+  },
+  {
+    "time": 180000.0,
+    "window": 40000.0,
+    "passed": true,
+    "consecutive_passes": 2,
+    "reasons": [],
+    "metrics": {
+      "spatial_change": 0.04238312104620374,
+      "temporal_change": 0.02877404517077045,
+      "density_change": 0.03863871676564558,
+      "field_power_change": 0.0006310078125092904,
+      "field_mean_change": 0.062302888763145575,
+      "temperature_error": 0.0014413243631348216,
+      "field_mean_size": 0.034747403867745316,
+      "spatial_tail": 0.05342625505896658,
+      "temporal_tail": 0.14426500883483961
+    }
+  }
+]

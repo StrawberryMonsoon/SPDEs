@@ -1,0 +1,60 @@
+[
+  {
+    "time": 20000.0,
+    "window": 10000.0,
+    "passed": false,
+    "consecutive_passes": 0,
+    "reasons": [
+      "spatial_change",
+      "density_change",
+      "temporal_tail"
+    ],
+    "metrics": {
+      "spatial_change": 0.08115035379191049,
+      "temporal_change": 0.06043250368484282,
+      "density_change": 0.11692638701693246,
+      "field_power_change": 0.003928896128617758,
+      "field_mean_change": 0.012129650350158304,
+      "temperature_error": 0.0015318288282384351,
+      "field_mean_size": 0.06527690340211463,
+      "spatial_tail": 0.025466399326875538,
+      "temporal_tail": 0.23709662494948774
+    }
+  },
+  {
+    "time": 60000.0,
+    "window": 20000.0,
+    "passed": true,
+    "consecutive_passes": 1,
+    "reasons": [],
+    "metrics": {
+      "spatial_change": 0.018990304907126443,
+      "temporal_change": 0.013747218249472337,
+      "density_change": 0.006432823103436419,
+      "field_power_change": 6.225324877493425e-06,
+      "field_mean_change": 0.03373889798410173,
+      "temperature_error": 0.0014377764850058705,
+      "field_mean_size": 0.06613218364558213,
+      "spatial_tail": 0.01591000596571989,
+      "temporal_tail": 0.1262389098752943
+    }
+  },
+  {
+    "time": 80000.0,
+    "window": 20000.0,
+    "passed": true,
+    "consecutive_passes": 2,
+    "reasons": [],
+    "metrics": {
+      "spatial_change": 0.03155236180793927,
+      "temporal_change": 0.0699871578574241,
+      "density_change": 0.01551195674059196,
+      "field_power_change": 0.0004748993979818839,
+      "field_mean_change": 0.01215682399206279,
+      "temperature_error": 0.0014377764850058705,
+      "field_mean_size": 0.0323932856614804,
+      "spatial_tail": 0.00590544571912807,
+      "temporal_tail": 0.1262389098752943
+    }
+  }
+]

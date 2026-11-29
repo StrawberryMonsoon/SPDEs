@@ -1,0 +1,48 @@
+BLOCK ANALYSIS OF SAVED RESULTS
+Error bars are +/- one estimated standard error, NOT 95% confidence intervals.
+They assume stationarity and approximately independent block means.
+Look for SE estimates that roughly level off as block duration increases.
+Estimates based on only a few blocks are noisy; no automatic equilibrium verdict is made.
+Mean density uses all measured samples; SE may omit a few final samples to make equal blocks.
+First/second-half and kinetic-temperature values are diagnostics, not proof of equilibrium.
+Spacing curves retain the original measurement interval and measured-density normalization.
+Spacing residuals use the saved BIN-AVERAGED prediction, not its value at the bin centre.
+Bins centred at or below KINK_WIDTH are omitted; filtering can also affect larger gaps.
+Only u <= MAX_SCALED_GAP is shown. No spacing uncertainty bands can be recovered from a pooled histogram.
+Do not interpret a smoother pooled histogram as many independent samples.
+Density ACF uses ONLY post-cutoff observations and subtracts each start's own measurement mean.
+The ACF is pair-normalized and shown only up to ACF_MAX_LAG_FRACTION of the record.
+Long-lag ACF estimates are noisy; estimated-mean subtraction can produce negative tails.
+A first 1/e crossing is descriptive: it is NOT a guaranteed independent-sampling interval,
+an integrated correlation time, or an automatic test of equilibration. No ACF confidence bands are supplied.
+Constant density: normalized ACF undefined. No resolved 1/e crossing: reported as NaN.
+New spacing_blocks files are saved for future uncertainty analysis; this script does not yet fit spacing error bands.
+
+Run 1: /Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261123_114139_137366
+beta=6, damping=1, dx=0.4, dt=0.02
+  ordered: density ACF first 1/e time=467.515; maximum plotted lag=20000
+  ordered: rho=0.0047910059, estimated SE=2.63e-05; first/second half=0.0048016621, 0.0047803496; kinetic T=0.166435, target=0.166667
+  mixed: density ACF first 1/e time=357.078; maximum plotted lag=20000
+  mixed: rho=0.0047653643, estimated SE=2.88e-05; first/second half=0.0048065078, 0.0047242207; kinetic T=0.166435, target=0.166667
+
+Run 2: /Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261123_185802_914128
+beta=6.5, damping=1, dx=0.4, dt=0.02
+  ordered: density ACF first 1/e time=1314.74; maximum plotted lag=20000
+  ordered: rho=0.0033681006, estimated SE=3.43e-05; first/second half=0.0034180088, 0.0033181924; kinetic T=0.153633, target=0.153846
+  mixed: density ACF first 1/e time=809.536; maximum plotted lag=20000
+  mixed: rho=0.0033747236, estimated SE=2.14e-05; first/second half=0.0033509287, 0.0033985186; kinetic T=0.153633, target=0.153846
+
+Run 3: /Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261124_082922_899611
+beta=6, damping=1, dx=0.25, dt=0.02
+  ordered: density ACF first 1/e time=215.516; maximum plotted lag=20000
+  ordered: rho=0.0044020718, estimated SE=2.33e-05; first/second half=0.0043997383, 0.0044044053; kinetic T=0.166111, target=0.166667
+  mixed: density ACF first 1/e time=471.844; maximum plotted lag=20000
+  mixed: rho=0.0044319409, estimated SE=2.84e-05; first/second half=0.0044864883, 0.0043773936; kinetic T=0.166115, target=0.166667
+
+Run 4: /Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261125_003236_844140
+beta=6, damping=1, dx=0.4, dt=0.01
+  ordered: density ACF first 1/e time=356.001; maximum plotted lag=20000
+  ordered: rho=0.0048010449, estimated SE=2.59e-05; first/second half=0.0048136982, 0.0047883916; kinetic T=0.166611, target=0.166667
+  mixed: density ACF first 1/e time=377.05; maximum plotted lag=20000
+  mixed: rho=0.0047431147, estimated SE=1.49e-05; first/second half=0.0047459424, 0.0047402871; kinetic T=0.166605, target=0.166667
+

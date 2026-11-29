@@ -1,0 +1,131 @@
+{
+  "format_version": 3,
+  "seed": 12345,
+  "beta": 6.0,
+  "damping": 1.0,
+  "kappa": 1.0,
+  "length": 51200.0,
+  "dx": 0.4,
+  "dt": 0.02,
+  "measurement_time": 80000.0,
+  "sample_interval": 4.0,
+  "correlation_interval": 20.0,
+  "spacing_block_time": 1000.0,
+  "min_equilibration_time": 20000.0,
+  "max_equilibration_time": 500000.0,
+  "initial_correlation_window": 10000.0,
+  "max_correlation_window": 80000.0,
+  "mixed_domain_size": 40.0,
+  "kink_width": 4.0,
+  "limits": {
+    "spatial_change": 0.08,
+    "temporal_change": 0.1,
+    "density_change": 0.1,
+    "field_power_change": 0.1,
+    "field_mean_change": 0.1,
+    "temperature_error": 0.03,
+    "field_mean_size": 0.2,
+    "spatial_tail": 0.15,
+    "temporal_tail": 0.2,
+    "minimum_walls": 20
+  },
+  "temporal_probes": 512,
+  "spatial_max_distance": 512.0,
+  "required_passes": 2,
+  "quick": false,
+  "status": "checks_passed",
+  "discarded_times": {
+    "ordered": 80000.0,
+    "mixed": 80000.0
+  },
+  "numpy_version": "2.5.2",
+  "rng": "PCG64; SeedSequence.spawn children 0,1; probes child 2",
+  "production_checks": {
+    "ordered": {
+      "halves": [],
+      "warm_vs_measurement": [],
+      "half_metrics": {
+        "spatial_change": 0.014412757072113947,
+        "temporal_change": 0.04075640011742186,
+        "density_change": 0.004438567211630516,
+        "field_power_change": 3.4677995146404273e-05,
+        "field_mean_change": 0.002546220640055954,
+        "temperature_error": 0.001405402635835662,
+        "field_mean_size": 0.006038133383029624,
+        "spatial_tail": 0.01603972068391971
+      },
+      "warm_vs_measurement_metrics": {
+        "spatial_change": 0.03468379818772864,
+        "temporal_change": 0.03959216106361409,
+        "density_change": 0.007867108118842501,
+        "field_power_change": 0.00023458806260774035,
+        "field_mean_change": 0.003431601706726908,
+        "temperature_error": 0.0014973050658491083,
+        "field_mean_size": 0.004765023063001647,
+        "spatial_tail": 0.020395128052300485,
+        "temporal_tail": 0.11612419063593478
+      }
+    },
+    "mixed": {
+      "halves": [],
+      "warm_vs_measurement": [],
+      "half_metrics": {
+        "spatial_change": 0.023250327099009697,
+        "temporal_change": 0.0435005353975742,
+        "density_change": 0.01711993667439812,
+        "field_power_change": 0.0005869761883361232,
+        "field_mean_change": 0.003373211832186569,
+        "temperature_error": 0.0014016405624668327,
+        "field_mean_size": 0.009056996390857053,
+        "spatial_tail": 0.01153098994754471
+      },
+      "warm_vs_measurement_metrics": {
+        "spatial_change": 0.026008658109134095,
+        "temporal_change": 0.055408516452321525,
+        "density_change": 0.021406500302016858,
+        "field_power_change": 0.0008492295353597899,
+        "field_mean_change": 0.027606852144181376,
+        "temperature_error": 0.001387914756398212,
+        "field_mean_size": 0.02023646166941761,
+        "spatial_tail": 0.00590544571912807,
+        "temporal_tail": 0.061641420339202384
+      }
+    }
+  },
+  "production_between_starts": [],
+  "production_between_start_metrics": {
+    "spatial_change": 0.017043813708107508,
+    "temporal_change": 0.03412479568449612,
+    "density_change": 0.005352028846369478,
+    "field_power_change": 0.00016647535294417223,
+    "field_mean_change": 0.0026053674117621217,
+    "temperature_error": 0.001387934445951533,
+    "field_mean_size": 0.007370390474763768,
+    "spatial_tail": 0.013377086615894094,
+    "temporal_tail": 0.027611731754367097
+  },
+  "between_start_checks": [
+    {
+      "times": [
+        80000.0,
+        80000.0
+      ],
+      "reasons": [],
+      "metrics": {
+        "spatial_change": 0.028832112188939635,
+        "temporal_change": 0.06520459942594178,
+        "density_change": 0.008339356290895673,
+        "field_power_change": 0.0004483849862416233,
+        "field_mean_change": 0.021569883025692346,
+        "temperature_error": 0.0014973050658491083,
+        "field_mean_size": 0.02023646166941761,
+        "spatial_tail": 0.020395128052300485,
+        "temporal_tail": 0.11612419063593478
+      }
+    }
+  ],
+  "end_times": {
+    "ordered": 160000.0,
+    "mixed": 160000.0
+  }
+}

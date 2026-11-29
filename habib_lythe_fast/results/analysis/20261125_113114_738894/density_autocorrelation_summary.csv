@@ -1,0 +1,9 @@
+run,folder,start,discarded_time,observations,sample_interval,maximum_lag,first_1e_time,status
+Run 1,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261123_114139_137366,ordered,80000.0,20000,4.0,20000.0,467.51543955866146,crossing_resolved
+Run 1,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261123_114139_137366,mixed,80000.0,20000,4.0,20000.0,357.07823020765096,crossing_resolved
+Run 2,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261123_185802_914128,ordered,260000.0,20000,4.0,20000.0,1314.742652567497,crossing_resolved
+Run 2,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261123_185802_914128,mixed,180000.0,20000,4.0,20000.0,809.5357114191975,crossing_resolved
+Run 3,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261124_082922_899611,ordered,80000.0,20000,4.0,20000.0,215.51634310046046,crossing_resolved
+Run 3,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261124_082922_899611,mixed,80000.0,20000,4.0,20000.0,471.84391401357186,crossing_resolved
+Run 4,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261125_003236_844140,ordered,80000.0,20000,4.0,20000.0,356.0013080559498,crossing_resolved
+Run 4,/Users/dhimanroy/Projects/PythonProject/SPDEs/habib_lythe_fast/results/20261125_003236_844140,mixed,80000.0,20000,4.0,20000.0,377.04995087503374,crossing_resolved

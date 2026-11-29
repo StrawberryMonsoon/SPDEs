@@ -1,0 +1,28 @@
+Equilibration diagnostics passed
+Status: checks_passed; seed=12345
+beta=6, damping=1, L=51200, dx=0.4, dt=0.02
+Requested measurement time per start=80000
+Each start has its own discarded time, saved in metadata.json.
+Diagnostics use explicit tolerances; passing is evidence, not proof of equilibrium.
+ordered: discarded time = 80000.0; final simulated time=160000
+  ordered measurement interval: (80000, 160000]
+  measured rho=0.00479100586; kinetic T=0.1664353 (target 0.1666667)
+  mean phi=0.00476502; mean phi^2=0.836645
+  spatial 1/e length=37.6129; temporal 1/e time=2092.05
+  Odd accepted wall counts: 50.08%
+mixed: discarded time = 80000.0; final simulated time=160000
+  mixed measurement interval: (80000, 160000]
+  measured rho=0.00476536426; kinetic T=0.1664353 (target 0.1666667)
+  mean phi=0.00737039; mean phi^2=0.836784
+  spatial 1/e length=38.0041; temporal 1/e time=2161.11
+  Odd accepted wall counts: 49.53%
+Pooled measured rho=0.00477818506
+Spacing prediction uses measured rho: its shape, not absolute density, is tested.
+Eq. (9) absolute density NOT tested: no validated comparison with independent Gamma and b.
+
+The detector can discard real walls; this is not a topological count.
+Nearby samples are correlated. Use analyze_results.py for density block-error estimates.
+1/e scales describe first crossings, not fitted exponential scales or integrated correlation times.
+NaN means no 1/e crossing was resolved, not a zero correlation length/time.
+Shaded correlation bands mark the tail tolerance; only the last 20% of each curve is tested against it.
+See each *_checks.json for decision metrics; metadata.json records between-start and measurement checks.
