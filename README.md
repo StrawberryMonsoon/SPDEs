@@ -6,7 +6,7 @@ The default maximum warm-up is now 500000 simulated time units per start.
 This is a ceiling: measurement still begins as soon as both starts pass and
 agree. The initial correlation window stays at 10000; automatic extension may
 now reach 80000, resolving time lags up to 40000. Measurement also lasts 80000
-per start so its correlation check can cover that same lag range.
+per start so its correlation check can cover the same lag range.
 
 All thresholds, the two-pass requirement, solver, seed, block storage, analysis,
 and progress/final comparison.png behavior are unchanged. Longer windows and
