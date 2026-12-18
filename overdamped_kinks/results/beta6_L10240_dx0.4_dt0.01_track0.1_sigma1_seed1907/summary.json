@@ -1,0 +1,36 @@
+{
+  "analysis": null,
+  "cut": null,
+  "done": 34,
+  "finished": false,
+  "looks": [],
+  "passes": 1,
+  "status": "warmup",
+  "warm_checks": [
+    {
+      "passed": false,
+      "reasons": [
+        "magnetization",
+        "phi",
+        "spatial_curve"
+      ],
+      "tails": [
+        0.10423611268357591,
+        0.06794848111225524
+      ],
+      "time": 20000.0,
+      "window_time": 10000.0
+    },
+    {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.09923822603786028,
+        0.09921742361811126
+      ],
+      "time": 30000.0,
+      "window_time": 10000.0
+    }
+  ],
+  "window": 10
+}
