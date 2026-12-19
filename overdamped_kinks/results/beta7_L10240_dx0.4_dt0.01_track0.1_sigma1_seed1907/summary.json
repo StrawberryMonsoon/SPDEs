@@ -1,0 +1,85 @@
+{
+  "analysis": null,
+  "cut": null,
+  "done": 240,
+  "finished": true,
+  "looks": [],
+  "passes": 1,
+  "status": "warm_limit",
+  "warm_checks": [
+    {
+      "passed": false,
+      "reasons": [
+        "C_xi",
+        "density",
+        "magnetization",
+        "phi",
+        "spatial_curve",
+        "temporal_tail"
+      ],
+      "tails": [
+        0.5663179311178921,
+        0.3688414975670918
+      ],
+      "time": 20000.0,
+      "window_time": 10000.0
+    },
+    {
+      "passed": false,
+      "reasons": [
+        "C_xi",
+        "density",
+        "magnetization",
+        "phi",
+        "spatial_curve",
+        "temporal_tail"
+      ],
+      "tails": [
+        0.3876831966059748,
+        0.1861479467509027
+      ],
+      "time": 40000.0,
+      "window_time": 20000.0
+    },
+    {
+      "passed": false,
+      "reasons": [
+        "C_xi",
+        "density",
+        "magnetization",
+        "phi",
+        "spatial_curve",
+        "temporal_tail"
+      ],
+      "tails": [
+        0.2606171692759341,
+        0.05734717748615591
+      ],
+      "time": 80000.0,
+      "window_time": 40000.0
+    },
+    {
+      "passed": false,
+      "reasons": [
+        "phi"
+      ],
+      "tails": [
+        0.031961066299853166,
+        0.03598312742132849
+      ],
+      "time": 160000.0,
+      "window_time": 80000.0
+    },
+    {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.06122722936105058,
+        0.019262690838978573
+      ],
+      "time": 240000.0,
+      "window_time": 80000.0
+    }
+  ],
+  "window": 80
+}

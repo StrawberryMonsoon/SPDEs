@@ -1,0 +1,362 @@
+{
+  "analysis": {
+    "ancestry_unknown_by_start": [
+      0.06462076064778903,
+      0.06219733504078441
+    ],
+    "batch_duration": 20000.0,
+    "batches": 32,
+    "counts": {
+      "birth": 4347600,
+      "death": 4347665,
+      "left_censored": 111967,
+      "lost_ids": 115645,
+      "unresolved": 57841,
+      "unresolved_delta": 108
+    },
+    "deaths": {
+      "I": 4110448,
+      "II": 127923,
+      "III": 23485,
+      "IV": 21256,
+      "unknown": 64553
+    },
+    "diffusion": {
+      "D": 0.24125520779352955,
+      "count": [
+        55304635,
+        54288668,
+        53064108,
+        51431511,
+        48995424,
+        45106895
+      ],
+      "exponent": 0.9880356791302042,
+      "lags": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "msd": [
+        0.5243625682764823,
+        1.0150772272865278,
+        1.987025329332971,
+        3.9248265425513726,
+        7.793984532811723,
+        15.499521826926921
+      ]
+    },
+    "duration_per_start": 320000.0,
+    "estimated_correlation_scale": 1955.054781260968,
+    "field_second_moment": 0.8523502536109433,
+    "issues": [
+      "unknown_ancestry",
+      "precision_tau_total",
+      "precision_tau_survivor",
+      "start_difference_tau_total",
+      "start_difference_tau_survivor"
+    ],
+    "meets_planning_checks": false,
+    "paired_bounds_including_unknown": [
+      0.2037037043998274,
+      0.2671065861744509
+    ],
+    "per_start": [
+      {
+        "D": 0.24133041140527997,
+        "birth_rate": 0.0006624212646484374,
+        "density": 0.004442392547607422,
+        "paired": 0.21870787071156528,
+        "tau_paired": 29.341831873455483,
+        "tau_survivor": 1600.6841285969226,
+        "tau_total": 1089.165561584188
+      },
+      {
+        "D": 0.2411808288975904,
+        "birth_rate": 0.0006643609619140625,
+        "density": 0.004487835998535156,
+        "paired": 0.21629436052053086,
+        "tau_paired": 30.748708439660046,
+        "tau_survivor": 1219.1996417443424,
+        "tau_total": 639.853136204535
+      }
+    ],
+    "precision": {
+      "D": {
+        "estimate": 0.24125520779352955,
+        "half_width": 0.0006779359090309197,
+        "meets_target": true,
+        "relative_half_width": 0.0028100363728152523,
+        "scale": "relative",
+        "target": 0.05
+      },
+      "birth_rate": {
+        "estimate": 0.00066339111328125,
+        "half_width": 1.2186026389057746e-06,
+        "meets_target": true,
+        "relative_half_width": 0.0018369293988253024,
+        "scale": "relative",
+        "target": 0.05
+      },
+      "density": {
+        "estimate": 0.004465114273071289,
+        "half_width": 6.057208030139924e-05,
+        "meets_target": true,
+        "relative_half_width": 0.013565628245329382,
+        "scale": "relative",
+        "target": 0.02
+      },
+      "paired": {
+        "estimate": 0.2174934135883274,
+        "half_width": 0.003447072113055518,
+        "meets_target": true,
+        "relative_half_width": 0.015849087363997847,
+        "scale": "absolute",
+        "target": 0.02
+      },
+      "tau_paired": {
+        "estimate": 30.03283132309382,
+        "half_width": 2.7395463969373193,
+        "meets_target": true,
+        "relative_half_width": 0.09121838588793786,
+        "scale": "relative",
+        "target": 0.1
+      },
+      "tau_survivor": {
+        "estimate": 1419.736739976832,
+        "half_width": 148.95564846724884,
+        "meets_target": false,
+        "relative_half_width": 0.10491779516086874,
+        "scale": "relative",
+        "target": 0.1
+      },
+      "tau_total": {
+        "estimate": 810.478433998336,
+        "half_width": 122.32592595114964,
+        "meets_target": false,
+        "relative_half_width": 0.1509305131632914,
+        "scale": "relative",
+        "target": 0.1
+      }
+    },
+    "stability": {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.015061950541580035,
+        0.025951983448612836
+      ],
+      "window_time": 80000.0
+    }
+  },
+  "cut": 80,
+  "done": 400,
+  "finished": true,
+  "looks": [
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_density",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 80000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_density",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_paired",
+        "start_difference_tau_survivor"
+      ],
+      "time": 100000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_paired",
+        "start_difference_tau_survivor"
+      ],
+      "time": 120000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_paired",
+        "start_difference_tau_survivor"
+      ],
+      "time": 140000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 160000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 180000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_density",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 200000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 220000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 240000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 260000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 280000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 300000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 320000.0
+    }
+  ],
+  "passes": 2,
+  "status": "measurement_limit",
+  "warm_checks": [
+    {
+      "passed": false,
+      "reasons": [
+        "C_xi",
+        "density",
+        "phi",
+        "spatial_curve",
+        "temporal_tail"
+      ],
+      "tails": [
+        0.2733317522858142,
+        0.15007243786999958
+      ],
+      "time": 20000.0,
+      "window_time": 10000.0
+    },
+    {
+      "passed": false,
+      "reasons": [
+        "C_xi",
+        "density",
+        "phi",
+        "spatial_curve"
+      ],
+      "tails": [
+        0.05270139161264139,
+        0.051916425642198616
+      ],
+      "time": 40000.0,
+      "window_time": 20000.0
+    },
+    {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.06793606754819188,
+        0.07184203605273033
+      ],
+      "time": 60000.0,
+      "window_time": 20000.0
+    },
+    {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.03564292018634641,
+        0.08367123128751293
+      ],
+      "time": 80000.0,
+      "window_time": 20000.0
+    }
+  ],
+  "window": 20
+}

@@ -1,11 +1,284 @@
 {
-  "analysis": null,
-  "cut": null,
-  "done": 34,
-  "finished": false,
-  "looks": [],
-  "passes": 1,
-  "status": "warmup",
+  "analysis": {
+    "ancestry_unknown_by_start": [
+      0.05949962391186191,
+      0.059694931173200134
+    ],
+    "batch_duration": 10000.0,
+    "batches": 64,
+    "counts": {
+      "birth": 8295024,
+      "death": 8295169,
+      "left_censored": 233672,
+      "lost_ids": 241639,
+      "unresolved": 120864,
+      "unresolved_delta": 288
+    },
+    "deaths": {
+      "I": 7724951,
+      "II": 309965,
+      "III": 64221,
+      "IV": 58101,
+      "unknown": 137931
+    },
+    "diffusion": {
+      "D": 0.26912790790983276,
+      "count": [
+        81700284,
+        79634215,
+        77090268,
+        73660766,
+        68582400,
+        60693982
+      ],
+      "exponent": 0.9826800678390233,
+      "lags": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "msd": [
+        0.5993076568428255,
+        1.1527567421264184,
+        2.2457592458632187,
+        4.419346563472666,
+        8.744519907703328,
+        17.323054883420397
+      ]
+    },
+    "duration_per_start": 320000.0,
+    "estimated_correlation_scale": 908.9994525913877,
+    "field_second_moment": 0.8303220066500627,
+    "issues": [
+      "unknown_ancestry",
+      "precision_tau_total",
+      "precision_tau_survivor"
+    ],
+    "meets_planning_checks": false,
+    "paired_bounds_including_unknown": [
+      0.24016867329157235,
+      0.2997659098978884
+    ],
+    "per_start": [
+      {
+        "D": 0.2695467000443596,
+        "birth_rate": 0.0012651361083984374,
+        "density": 0.0067138355102539056,
+        "paired": 0.2534286522570239,
+        "tau_paired": 17.822119708592446,
+        "tau_survivor": 632.4143423859031,
+        "tau_total": 318.1228075400733
+      },
+      {
+        "D": 0.26870774099297196,
+        "birth_rate": 0.0012663043212890624,
+        "density": 0.006708209014892578,
+        "paired": 0.2573517228294423,
+        "tau_paired": 19.583923553869173,
+        "tau_survivor": 560.1294326252948,
+        "tau_total": 282.0976466534907
+      }
+    ],
+    "precision": {
+      "D": {
+        "estimate": 0.26912790790983276,
+        "half_width": 0.0004915617664162039,
+        "meets_target": true,
+        "relative_half_width": 0.0018264986720771233,
+        "scale": "relative",
+        "target": 0.05
+      },
+      "birth_rate": {
+        "estimate": 0.00126572021484375,
+        "half_width": 1.6825112825941217e-06,
+        "meets_target": true,
+        "relative_half_width": 0.0013292916261132984,
+        "scale": "relative",
+        "target": 0.05
+      },
+      "density": {
+        "estimate": 0.006711022262573243,
+        "half_width": 3.882274702974925e-05,
+        "meets_target": true,
+        "relative_half_width": 0.005784922998432022,
+        "scale": "relative",
+        "target": 0.02
+      },
+      "paired": {
+        "estimate": 0.2553891615810041,
+        "half_width": 0.0020170138020954727,
+        "meets_target": true,
+        "relative_half_width": 0.007897805018854405,
+        "scale": "absolute",
+        "target": 0.02
+      },
+      "tau_paired": {
+        "estimate": 18.650031941118566,
+        "half_width": 1.501052754038171,
+        "meets_target": true,
+        "relative_half_width": 0.08048526451736163,
+        "scale": "relative",
+        "target": 0.1
+      },
+      "tau_survivor": {
+        "estimate": 598.2986829131478,
+        "half_width": 72.7427912500917,
+        "meets_target": false,
+        "relative_half_width": 0.12158273672925907,
+        "scale": "relative",
+        "target": 0.1
+      },
+      "tau_total": {
+        "estimate": 292.45474851801424,
+        "half_width": 46.80815251812805,
+        "meets_target": false,
+        "relative_half_width": 0.16005263294688757,
+        "scale": "relative",
+        "target": 0.1
+      }
+    },
+    "stability": {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.004514991083355873,
+        0.007404174279412208
+      ],
+      "window_time": 80000.0
+    }
+  },
+  "cut": 40,
+  "done": 360,
+  "finished": true,
+  "looks": [
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_survivor"
+      ],
+      "time": 80000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total"
+      ],
+      "time": 100000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total"
+      ],
+      "time": 120000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 140000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 160000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_paired",
+        "precision_tau_survivor",
+        "start_difference_tau_total",
+        "start_difference_tau_survivor"
+      ],
+      "time": 180000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor",
+        "start_difference_tau_survivor"
+      ],
+      "time": 200000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor"
+      ],
+      "time": 220000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor",
+        "start_difference_tau_survivor"
+      ],
+      "time": 240000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor",
+        "start_difference_tau_survivor"
+      ],
+      "time": 260000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor"
+      ],
+      "time": 280000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor"
+      ],
+      "time": 300000.0
+    },
+    {
+      "issues": [
+        "unknown_ancestry",
+        "precision_tau_total",
+        "precision_tau_survivor"
+      ],
+      "time": 320000.0
+    }
+  ],
+  "passes": 2,
+  "status": "measurement_limit",
   "warm_checks": [
     {
       "passed": false,
@@ -29,6 +302,16 @@
         0.09921742361811126
       ],
       "time": 30000.0,
+      "window_time": 10000.0
+    },
+    {
+      "passed": true,
+      "reasons": [],
+      "tails": [
+        0.10790518743714783,
+        0.04670119239746951
+      ],
+      "time": 40000.0,
       "window_time": 10000.0
     }
   ],
